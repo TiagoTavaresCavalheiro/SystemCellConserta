@@ -242,7 +242,7 @@ input[type="text"] {
   }
 
   .post iframe{
-    width: 13em;
+    width: 10em;
     height: auto;
   }
   
@@ -275,4 +275,5 @@ input[type="text"] {
    margin: 0;
    width: 100%;
  }
+
 
